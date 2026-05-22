@@ -35,7 +35,6 @@ python -m venv venv
 
 - **日常使用**：双击 `启动（无控制台）.bat`
 - **调试**：双击 `启动（带控制台）.bat`
-
 任务数据默认从 [`task_list/tasks.json`](task_list/tasks.json) 读取（当前为**示例数据**）。
 
 ---
