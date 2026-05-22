@@ -2,8 +2,6 @@
 
 基于 Tkinter 的本地任务管理工具，支持 iCal 导出、GitHub Gist 同步与 AI 自然语言解析。
 
-**本仓库为可公开发布版本**：代码完整，任务数据为示例，密钥与路径均为占位符。
-
 ---
 
 ## 快速开始
@@ -39,24 +37,7 @@ python -m venv venv
 
 ---
 
-## 发布到 GitHub
 
-本目录已脱敏，可直接初始化远程仓库：
-
-```powershell
-cd ai_daily_task_v2
-git init
-git add .
-git status
-git commit -m "Initial release: AI daily task planner with sample data"
-git branch -M main
-git remote add origin https://github.com/你的用户名/ai_daily_task_v2.git
-git push -u origin main
-```
-
-推送前请确认 `git status` 中**没有** `venv/` 与个人备份文件。
-
----
 
 ## 目录说明
 
