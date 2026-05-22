@@ -1,0 +1,54 @@
+[
+  {
+    "uid": "demo-001",
+    "summary": "示例：阅读项目 README",
+    "priority": "P1",
+    "description": "熟悉配置项与启动方式",
+    "start": "2026-05-22T09:00:00",
+    "end": "2026-05-22T10:00:00",
+    "date": "2026-05-22",
+    "is_all_day": false,
+    "duration": 1.0,
+    "completed": false,
+    "original_date": "2026-05-22"
+  },
+  {
+    "uid": "demo-002",
+    "summary": "示例：填写 config.py 中的密钥",
+    "priority": "P0",
+    "description": "将 xxxxxxxx 替换为你自己的 GitHub Token 与 Gemini API Key",
+    "start": "2026-05-22T10:30:00",
+    "end": "2026-05-22T11:00:00",
+    "date": "2026-05-22",
+    "is_all_day": false,
+    "duration": 0.5,
+    "completed": false,
+    "original_date": "2026-05-22"
+  },
+  {
+    "uid": "demo-003",
+    "summary": "示例：跟小明一起整理周报",
+    "priority": "P3",
+    "description": "周六白天跟小明一起完成周报整理（演示数据）",
+    "start": "2026-05-24",
+    "end": null,
+    "date": "2026-05-24",
+    "is_all_day": true,
+    "duration": null,
+    "completed": false,
+    "original_date": "2026-05-24"
+  },
+  {
+    "uid": "demo-004",
+    "summary": "示例：已完成任务",
+    "priority": "P2",
+    "description": "这是一条已完成的演示任务",
+    "start": "2026-05-20T14:00:00",
+    "end": "2026-05-20T15:30:00",
+    "date": "2026-05-20",
+    "is_all_day": false,
+    "duration": 1.5,
+    "completed": true,
+    "original_date": "2026-05-20"
+  }
+]
